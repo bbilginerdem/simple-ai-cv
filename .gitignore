@@ -42,3 +42,8 @@ output/*.pdf
 
 # Generated plain-text deliverables:
 output/*.txt
+
+# AI coding tools
+.claude/
+.qodo/
+.antigravity/
