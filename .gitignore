@@ -47,3 +47,4 @@ output/*.txt
 .claude/
 .qodo/
 .antigravity/
+.qoder/
