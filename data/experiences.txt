@@ -15,9 +15,15 @@
 - Back-end: REST API, Node.js, Django, FastAPI, Strapi, GraphQL, PostgreSQL
 - Front-end: React, Next.js, React Native, Redux, HTML5, CSS, Expo, Angular
 - DevOps / testing: Jest, Git, Docker, AWS, Azure, Vercel
-- Also used, but only claim these when a selected role or project below actually used them: Tailwind CSS, GSAP, jQuery, Java, Spring Boot, Oracle DB, R, Matlab, Arduino, Bluetooth, Ethers.js, Wagmi, Styled Components, Context API, Admin.js, Figma, Google Analytics, SEO
+- Also used, but only claim these when a selected role or project below actually used them: Tailwind CSS, GSAP, jQuery, Java, Spring Boot, Oracle DB, R, Matlab, Arduino, Bluetooth, Ethers.js, Wagmi, Styled Components, Context API, Admin.js, Figma, Google Analytics, SEO, Zustand, MMKV, Reanimated, Gesture Handler, react-native-svg, Expo Router, React Native Testing Library, Maestro, GitHub Actions, EAS Build, Uniwind
 
 ## Experience
+
+### Freelance — Ankara, Turkey — Freelance Software Developer (mobile and web) — Feb 2022 – present
+- Always include this entry in every tailored CV, at the top of Experience. Fill its bullets with the freelance projects below that are closest to the target job, one project per bullet, naming the project.
+- The title may lead with the discipline the job asks for (for example "Freelance Mobile Developer" or "Freelance Full-Stack Developer") only when the selected bullets show that work.
+- Freelance projects (details under Projects): VervaFit, Keta mobile app, Keta web platform, Final Compendium, Waste-Age, Ex-xport.
+- Do not name clients beyond the project names, and do not add client counts, revenue, or ratings.
 
 ### NexArb — Munich, Germany (remote) — Software Developer — Nov 2023 – Sep 2024
 - Architected two web applications end to end, including secure authentication flows and dashboard interfaces for 500+ concurrent users.
@@ -56,11 +62,30 @@
 
 ## Projects
 
+### VervaFit — physiotherapy exercise mobile app — Ankara — Nov 2026 – present
+- Freelance project (part of the Freelance entry under Experience). Pre-release: works end to end on Android; exercise content is still mock content awaiting a physiotherapist. Do not call it released or published.
+- Stack: React Native, Expo (Expo Router, New Architecture), TypeScript, Zustand, MMKV, Reanimated, Gesture Handler, react-native-svg, Jest, React Native Testing Library, Maestro, GitHub Actions, EAS Build.
+- Offline-first, account-free app: users mark pain on a 49-region SVG body map (pinch and double-tap zoom, mirrored front/back views), pass a red-flag safety check, get a three-day exercise plan, follow it in a timed player with sound and haptic cues, and track pain and adherence in a report exported as PDF.
+- Turkish-first with full English; all health data stays on the device (MMKV).
+- Local reminders with expo-notifications: daily or weekly schedules, "Start now" and "Snooze 1h" actions, and validated deep links into the player.
+- Deterministic logic (program engine, scoring, schedules, adherence, report aggregation) in pure functions with unit tests; Jest and React Native Testing Library tests plus architecture and accessibility guard tests; Maestro end-to-end flows.
+- GitHub Actions CI runs typecheck, lint, tests, unused-code checks, and expo-doctor; a GitHub Actions workflow triggers EAS preview builds.
+- Bundle audit cut the Android JavaScript bundle from 3,883 KB to 3,357 KB by moving schema validation to tests.
+- Fixed an Android-only bug where the body map's back view never appeared, caused by how Android resolves backfaceVisibility on rotated views.
+- Light and dark themes with design tokens; text contrast tested against WCAG AA.
+
+### Keta mobile app — React Native port of the Keta Akademi learning platform — Ankara — Feb 2026 – present
+- Freelance project (part of the Freelance entry under Experience).
+- Stack: React Native, Expo, Expo Router, TypeScript, Zustand, Reanimated, Tailwind CSS via Uniwind, React Native Reusables, Strapi API.
+- Ported every user-facing page of the Keta Next.js web app to a native screen, backed by the same Strapi API: courses, topics, practice exams with reports, private lessons, sign-in and sign-up.
+- Runs on Android, iOS, and web from one codebase.
+
 ### Brand Management — Ankara — Jan 2026 – May 2026
 - Social media management, digital marketing, and video editing.
 - Built company landing page and managed online store operations.
 
 ### Keta — full-stack headless CMS — Ankara — Jan 2025 – present
+- Freelance project (part of the Freelance entry under Experience).
 - Stack: Next.js, Strapi, PostgreSQL, Docker.
 - Next.js frontend and Strapi headless CMS. Maintains dynamic content for ketaakademi.com.
 - Docker and Docker Compose for Next.js, Strapi, and PostgreSQL.
@@ -79,21 +104,21 @@
 - Deploys on Vercel. Uses Google Analytics for UI decisions.
 
 ### Final Compendium — cross-platform mobile app — Ankara — Mar 2023 – Oct 2023
-- Freelance or independent project (the user listed it among freelance projects; do not name a client).
+- Freelance project (part of the Freelance entry under Experience).
 - Stack: React Native, Expo, Styled Components, Context API.
 - Built a cross-platform mobile application for iOS and Android with React Native and Expo.
 - Managed global state with the Context API and built modular UI components with Styled Components.
 - Tuned performance and responsiveness across varying screen sizes and operating system versions.
 
 ### Waste-Age — corporate sustainability platform — Ankara — May 2022 – Nov 2022
-- Freelance or independent project (the user listed it among freelance projects; do not name a client).
+- Freelance project (part of the Freelance entry under Experience).
 - Stack: Next.js, Tailwind CSS, Node.js.
 - Built responsive landing and authentication workflows for B2B users analyzing industrial waste metrics.
 - Built data visualization interfaces for corporate waste profiles.
 - Built a Node.js backend for data processing and secure authentication.
 
 ### Ex-xport — mobile app and admin dashboard — Ankara — Feb 2022 – Dec 2022
-- Freelance or independent project (the user listed it among freelance projects; do not name a client).
+- Freelance project (part of the Freelance entry under Experience).
 - Stack: React Native, Expo, Figma, Admin.js.
 - Implemented Figma design specifications in a cross-platform mobile app with React Native and Expo.
 - Configured and deployed an Admin.js back office for data entry, user administration, and system monitoring.

@@ -25,6 +25,7 @@ A request to tailor the CV, outputs, application, letter of intent, or cover let
 3. Rewrite `source/sections/en/*.tex`, `source/sections/tr/*.tex`, and the headings and metadata in `source/cv-en.tex` and `source/cv-tr.tex` when the job calls for a different emphasis.
    - Keep the same selection and emphasis in both languages; translate faithfully rather than adding new claims.
    - Put the matching roles, projects, and skills first.
+   - Always keep the `Freelance` entry at the top of Experience in both languages (Turkish: `Serbest Çalışma`). Fill it with the freelance projects from `data/experiences.txt` that are closest to the job, one bullet per project that names it. When none is directly relevant, pick the nearest ones (shared stack, platform, or kind of work). Its title may lead with the job's discipline only when the chosen bullets show that work. Do not repeat those projects in the Projects section.
    - Use words from the job posting only when `data/experiences.txt` already supports them.
    - Keep each CV to one or two pages.
    - Keep these commands: `\headinginline`, `\entrybig`, `\entry`, `\innerlist`, `\denseouterlist`. `\headinginline` takes the headline as its optional argument.

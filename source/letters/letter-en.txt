@@ -1,5 +1,5 @@
 Behzat Bilgin Erdem
-Software Engineer, 5+ years — React Native, TypeScript & Performance-Focused UI
+Software Engineer, 5+ years — React Native, Expo & TypeScript Mobile Apps
 Email: bbilgin.erdem@gmail.com | Phone: +90 545 932 4879
 Website: behzatbilginerdem.com | LinkedIn: bbilginerdem | GitHub: bbilginerdem
 
@@ -13,16 +13,16 @@ Dear Hiring Team,
 
 I am applying for the Senior Mobile Developer role at Efsora. Designing and prototyping performance-critical React Native experiences alongside AI engineers and product managers, inside client R&D projects, closely matches the mobile, frontend, and prototyping work I have done over 5+ years as a software engineer.
 
-My background combines React Native, React/Next.js, TypeScript, JavaScript, and Redux with Bluetooth hardware integration, AI-powered product features, performance optimization, Jest and unit testing, and MVP delivery as a co-founder. A physics background shapes how I break down complex technical problems.
+My background combines React Native, Expo, TypeScript, Redux, and Zustand with Jest, React Native Testing Library, and Maestro testing, GitHub Actions CI with EAS builds, Bluetooth hardware integration, AI-powered product features, and performance optimization. A physics background shapes how I break down complex technical problems.
 
 Key relevant experience:
 
-- React Native delivery: As co-founder of Partylee, led the React Native frontend of a cross-platform mobile app that earned a 4.7-star beta rating, launched the MVP to 2,500 unique visitors in its first month, and built two more React Native and Expo apps, Final Compendium and Ex-xport, in freelance and independent work.
-- R&D and device integration: At the Research and Application Center for Space and Accelerator Technologies, connected React Native apps over Bluetooth to 12 specialized devices and designed embedded-to-mobile data flow for real-time monitoring with sub-100ms latency.
-- Performance engineering: Resolved 12 critical API bottlenecks and cut latency by 35% at NexArb; reduced page load time by 450ms with GraphQL at FirstBatch; cut bundle size by 150KB at Cubicl by replacing heavy third-party libraries.
-- AI integration, animation, and quality: Built VideoAI's AI-powered dashboard with voice/video model integration and multi-gigabyte uploads; built a mobile-first site with GSAP animation for ankaralindyhop.org; set up unit tests reaching 85% code coverage at Volthread.
+- React Native delivery: As a freelancer I am building VervaFit, an offline-first React Native and Expo health app (pre-release), and ported the Keta learning platform to React Native for Android, iOS, and web; earlier I led Partylee's React Native frontend to a 4.7-star beta rating and built the Final Compendium and Ex-xport apps.
+- Testing and CI/CD: For VervaFit I unit-tested the program engine as pure functions, added Jest, React Native Testing Library, and Maestro end-to-end tests, and set up GitHub Actions CI with EAS preview builds.
+- Performance engineering: Cut VervaFit's Android JavaScript bundle from 3,883 KB to 3,357 KB; resolved 12 critical API bottlenecks and cut latency by 35% at NexArb; reduced page load time by 450ms at FirstBatch.
+- R&D, devices, and AI: Connected React Native apps over Bluetooth to 12 specialized devices with sub-100ms real-time monitoring at the Research and Application Center for Space and Accelerator Technologies, and built VideoAI's AI-powered voice/video dashboard.
 
-I would welcome the opportunity to bring this hands-on React Native, performance, and prototyping experience to Efsora's enterprise mobile applications, with careful testing and validation behind every release. Thank you for your time and consideration.
+I would welcome the opportunity to bring this hands-on React Native, testing, and performance experience to Efsora's enterprise mobile applications, with careful validation behind every release. Thank you for your time and consideration.
 
 Sincerely,
 Behzat Bilgin Erdem

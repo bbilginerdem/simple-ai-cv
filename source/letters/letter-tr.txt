@@ -1,5 +1,5 @@
 Behzat Bilgin Erdem
-Yazılım Mühendisi, 5+ Yıl — React Native, TypeScript & Performans Odaklı Arayüz
+Yazılım Mühendisi, 5+ Yıl — React Native, Expo & TypeScript Mobil Uygulamalar
 E-posta: bbilgin.erdem@gmail.com | Tel: +90 545 932 4879
 Web: behzatbilginerdem.com | LinkedIn: bbilginerdem | GitHub: bbilginerdem
 
@@ -13,16 +13,16 @@ Sayın İşe Alım Ekibi,
 
 Efsora için açılan Senior Mobile Developer pozisyonuna başvuruyorum. Müşteri Ar-Ge projelerinde yapay zekâ mühendisleri ve ürün yöneticileriyle birlikte performansın kritik olduğu React Native deneyimleri tasarlamak ve prototiplemek, 5+ yıllık yazılım mühendisliği kariyerimde yaptığım mobil, ön yüz ve prototipleme çalışmalarıyla yakından örtüşüyor.
 
-Geçmişimde React Native, React/Next.js, TypeScript, JavaScript ve Redux; Bluetooth ile donanım entegrasyonu, yapay zekâ destekli ürün özellikleri, performans optimizasyonu, Jest ve birim testleri ile kurucu ortak olarak MVP teslimi bulunuyor. Fizik altyapım, karmaşık teknik problemleri analiz etme biçimimi şekillendiriyor.
+Geçmişimde React Native, Expo, TypeScript, Redux ve Zustand; Jest, React Native Testing Library ve Maestro ile test, EAS derlemeli GitHub Actions CI, Bluetooth ile donanım entegrasyonu, yapay zekâ destekli ürün özellikleri ve performans optimizasyonu bulunuyor. Fizik altyapım, karmaşık teknik problemleri analiz etme biçimimi şekillendiriyor.
 
 Öne çıkan deneyimlerim:
 
-- React Native teslimi: Partylee'nin kurucu ortağı olarak 4.7 yıldızlı beta puanı alan platformlar arası mobil uygulamanın React Native ön yüzüne liderlik ettim, MVP'yi ilk ayında 2.500 tekil ziyaretçiye ulaştırdım; serbest ve bağımsız çalışmalarda React Native ve Expo ile Final Compendium ve Ex-xport uygulamalarını geliştirdim.
-- Ar-Ge ve cihaz entegrasyonu: Uzay ve Hızlandırıcı Teknolojileri Uygulama ve Araştırma Merkezi'nde React Native uygulamalarını Bluetooth üzerinden 12 özel cihaza bağladım ve 100ms altı gecikmeyle gerçek zamanlı izleme için gömülü sistemden mobile veri akışı tasarladım.
-- Performans mühendisliği: NexArb'da 12 kritik API darboğazını çözerek gecikmeyi %35 azalttım; FirstBatch'te GraphQL ile sayfa yüklenme süresini 450ms kısalttım; Cubicl'de ağır üçüncü taraf kütüphaneleri değiştirerek paket boyutunu 150KB küçülttüm.
-- Yapay zekâ entegrasyonu, animasyon ve kalite: VideoAI'nin ses/video model entegrasyonu ve çok gigabaytlık yüklemeler içeren yapay zekâ destekli gösterge panelini geliştirdim; ankaralindyhop.org için GSAP animasyonlu, mobil öncelikli bir site geliştirdim; Volthread'de %85 kod kapsamına ulaşan birim testleri kurdum.
+- React Native teslimi: Serbest çalışan olarak çevrimdışı öncelikli bir React Native ve Expo sağlık uygulaması olan VervaFit'i (yayın öncesi) geliştiriyorum ve Keta öğrenme platformunu Android, iOS ve web için React Native'e taşıdım; daha önce Partylee'nin React Native ön yüzüne liderlik ederek 4.7 yıldızlı beta puanına ulaştım ve Final Compendium ile Ex-xport uygulamalarını geliştirdim.
+- Test ve CI/CD: VervaFit'te program motorunu saf fonksiyonlarla birim testine aldım; Jest, React Native Testing Library ve Maestro uçtan uca testleri ekledim ve EAS önizleme derlemeleriyle GitHub Actions CI kurdum.
+- Performans mühendisliği: VervaFit'in Android JavaScript paketini 3.883 KB'tan 3.357 KB'a indirdim; NexArb'da 12 kritik API darboğazını çözerek gecikmeyi %35 azalttım; FirstBatch'te sayfa yüklenme süresini 450ms kısalttım.
+- Ar-Ge, cihazlar ve yapay zekâ: Uzay ve Hızlandırıcı Teknolojileri Uygulama ve Araştırma Merkezi'nde React Native uygulamalarını Bluetooth üzerinden 12 özel cihaza bağlayarak 100ms altı gecikmeyle gerçek zamanlı izleme sağladım; VideoAI'nin yapay zekâ destekli ses/video gösterge panelini geliştirdim.
 
-Bu uygulamalı React Native, performans ve prototipleme deneyimini, her sürümün arkasında dikkatli test ve doğrulama ile Efsora'nın kurumsal mobil uygulamalarına taşımak isterim. Zamanınız ve değerlendirmeniz için teşekkür ederim.
+Bu uygulamalı React Native, test ve performans deneyimini, her sürümün arkasında dikkatli doğrulama ile Efsora'nın kurumsal mobil uygulamalarına taşımak isterim. Zamanınız ve değerlendirmeniz için teşekkür ederim.
 
 Saygılarımla,
 Behzat Bilgin Erdem

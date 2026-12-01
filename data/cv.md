@@ -27,9 +27,15 @@ Frontend-heavy software engineer with 5+ years building web and mobile products 
 - UI and animation: HTML5, CSS, Tailwind CSS, Styled Components, jQuery, GSAP
 - Back-end: Node.js, Django, FastAPI, Strapi, GraphQL, REST APIs, PostgreSQL, Oracle DB, Spring Boot
 - DevOps and testing: Git, Docker, Docker Compose, Jest, AWS, Azure, Vercel
+- Mobile tooling: Expo Router, Zustand, MMKV, Reanimated, Gesture Handler, react-native-svg, React Native Testing Library, Maestro, GitHub Actions, EAS Build
 - Also used: Ethers.js, Wagmi, Web3 interfaces, Context API, Admin.js, Arduino, Bluetooth, Figma, Google Analytics, SEO, Core Web Vitals, mobile-first design, data visualization
 
 ## Experience
+
+### Freelance Software Developer (mobile and web) — Freelance — Ankara, Turkey — Feb 2022 - Present
+
+- Built and maintain the VervaFit physiotherapy exercise app and the Keta mobile app in React Native and Expo, plus the Keta web platform.
+- Earlier freelance projects: Final Compendium and Ex-xport (React Native and Expo mobile apps) and Waste-Age (Next.js platform). Details under Projects.
 
 ### Software Developer — NexArb — Munich, Germany (remote) — Nov 2023 - Sep 2024
 
@@ -74,6 +80,25 @@ Frontend-heavy software engineer with 5+ years building web and mobile products 
 - Earned three Oracle certifications.
 
 ## Projects
+
+### VervaFit — physiotherapy exercise mobile app (freelance, pre-release) — Ankara, Turkey — Nov 2026 - Present
+
+Stack: React Native, Expo, Expo Router, TypeScript, Zustand, MMKV, Reanimated, Gesture Handler, react-native-svg, Jest, React Native Testing Library, Maestro, GitHub Actions, EAS Build.
+
+- Built an offline-first, account-free app: a 49-region SVG body map with pinch and double-tap zoom, a red-flag safety check, a three-day exercise plan, a timed player with sound and haptic cues, and a pain and adherence report exported as PDF.
+- Turkish-first with full English; health data stays on the device in MMKV.
+- Local reminders with notification actions and validated deep links into the player.
+- Unit-tested the program engine, scoring, schedules, and report aggregation as pure functions; added React Native Testing Library, architecture, and accessibility tests and Maestro end-to-end flows.
+- Set up GitHub Actions CI (typecheck, lint, tests, unused-code checks, expo-doctor) and a workflow that triggers EAS preview builds.
+- Cut the Android JavaScript bundle from 3,883 KB to 3,357 KB through a bundle audit.
+- Fixed an Android-only bug that hid the body map's back view.
+
+### Keta mobile app — React Native port of the Keta Akademi platform (freelance) — Ankara, Turkey — Feb 2026 - Present
+
+Stack: React Native, Expo, Expo Router, TypeScript, Zustand, Reanimated, Tailwind CSS (Uniwind), React Native Reusables, Strapi API.
+
+- Ported every user-facing page of the Keta Next.js web app to native screens on the same Strapi API: courses, topics, practice exams with reports, private lessons, sign-in and sign-up.
+- One codebase for Android, iOS, and web.
 
 ### Brand Management — brand and digital operations — Ankara, Turkey — Jan 2026 - May 2026
 

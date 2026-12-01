@@ -97,6 +97,16 @@
   ],
   "work": [
     {
+      "name": "Freelance",
+      "position": "Freelance Software Developer (mobile and web)",
+      "location": "Ankara, Turkey",
+      "startDate": "2022-02",
+      "highlights": [
+        "Built and maintain the VervaFit physiotherapy exercise app and the Keta mobile app in React Native and Expo, plus the Keta web platform.",
+        "Earlier freelance projects: Final Compendium and Ex-xport (React Native and Expo) and Waste-Age (Next.js)."
+      ]
+    },
+    {
       "name": "NexArb",
       "position": "Software Developer",
       "location": "Munich, Germany (remote)",
@@ -182,6 +192,57 @@
     }
   ],
   "projects": [
+    {
+      "name": "VervaFit",
+      "description": "Physiotherapy exercise mobile app (freelance, pre-release).",
+      "keywords": [
+        "React Native",
+        "Expo",
+        "Expo Router",
+        "TypeScript",
+        "Zustand",
+        "MMKV",
+        "Reanimated",
+        "Gesture Handler",
+        "react-native-svg",
+        "Jest",
+        "React Native Testing Library",
+        "Maestro",
+        "GitHub Actions",
+        "EAS Build"
+      ],
+      "startDate": "2026-11",
+      "highlights": [
+        "Offline-first, account-free app with a 49-region SVG body map, safety check, three-day exercise plan, timed player with sound and haptic cues, and PDF pain and adherence report.",
+        "Turkish-first with full English; health data stays on the device in MMKV.",
+        "Local reminders with notification actions and validated deep links.",
+        "Unit-tested pure-function program logic; React Native Testing Library, architecture and accessibility tests; Maestro end-to-end flows.",
+        "GitHub Actions CI (typecheck, lint, tests, unused-code checks, expo-doctor) and EAS preview builds.",
+        "Bundle audit cut the Android JavaScript bundle from 3,883 KB to 3,357 KB.",
+        "Fixed an Android-only bug that hid the body map's back view."
+      ]
+    },
+    {
+      "name": "Keta mobile app",
+      "description": "React Native port of the Keta Akademi learning platform (freelance).",
+      "keywords": [
+        "React Native",
+        "Expo",
+        "Expo Router",
+        "TypeScript",
+        "Zustand",
+        "Reanimated",
+        "Tailwind CSS",
+        "Uniwind",
+        "React Native Reusables",
+        "Strapi"
+      ],
+      "startDate": "2026-02",
+      "highlights": [
+        "Ported every user-facing page of the Keta Next.js web app to native screens on the same Strapi API.",
+        "One codebase for Android, iOS, and web."
+      ]
+    },
     {
       "name": "Brand Management",
       "description": "Brand operations, digital marketing, and web presence.",
