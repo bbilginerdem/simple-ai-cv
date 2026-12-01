@@ -17,7 +17,7 @@ My background combines React Native, React/Next.js, TypeScript, JavaScript, and 
 
 Key relevant experience:
 
-- React Native delivery: As co-founder of Partylee, led the React Native frontend of a cross-platform mobile app that earned a 4.7-star beta rating, and launched the MVP to 2,500 unique visitors in its first month.
+- React Native delivery: As co-founder of Partylee, led the React Native frontend of a cross-platform mobile app that earned a 4.7-star beta rating, launched the MVP to 2,500 unique visitors in its first month, and built two more React Native and Expo apps, Final Compendium and Ex-xport, in freelance and independent work.
 - R&D and device integration: At the Research and Application Center for Space and Accelerator Technologies, connected React Native apps over Bluetooth to 12 specialized devices and designed embedded-to-mobile data flow for real-time monitoring with sub-100ms latency.
 - Performance engineering: Resolved 12 critical API bottlenecks and cut latency by 35% at NexArb; reduced page load time by 450ms with GraphQL at FirstBatch; cut bundle size by 150KB at Cubicl by replacing heavy third-party libraries.
 - AI integration, animation, and quality: Built VideoAI's AI-powered dashboard with voice/video model integration and multi-gigabyte uploads; built a mobile-first site with GSAP animation for ankaralindyhop.org; set up unit tests reaching 85% code coverage at Volthread.

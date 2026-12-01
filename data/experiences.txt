@@ -78,6 +78,26 @@
 - Core Web Vitals and SEO work, mobile-first layout.
 - Deploys on Vercel. Uses Google Analytics for UI decisions.
 
+### Final Compendium — cross-platform mobile app — Ankara — Mar 2023 – Oct 2023
+- Freelance or independent project (the user listed it among freelance projects; do not name a client).
+- Stack: React Native, Expo, Styled Components, Context API.
+- Built a cross-platform mobile application for iOS and Android with React Native and Expo.
+- Managed global state with the Context API and built modular UI components with Styled Components.
+- Tuned performance and responsiveness across varying screen sizes and operating system versions.
+
+### Waste-Age — corporate sustainability platform — Ankara — May 2022 – Nov 2022
+- Freelance or independent project (the user listed it among freelance projects; do not name a client).
+- Stack: Next.js, Tailwind CSS, Node.js.
+- Built responsive landing and authentication workflows for B2B users analyzing industrial waste metrics.
+- Built data visualization interfaces for corporate waste profiles.
+- Built a Node.js backend for data processing and secure authentication.
+
+### Ex-xport — mobile app and admin dashboard — Ankara — Feb 2022 – Dec 2022
+- Freelance or independent project (the user listed it among freelance projects; do not name a client).
+- Stack: React Native, Expo, Figma, Admin.js.
+- Implemented Figma design specifications in a cross-platform mobile app with React Native and Expo.
+- Configured and deployed an Admin.js back office for data entry, user administration, and system monitoring.
+
 ### Social Media Manager — Ankara — Mar 2024 – Aug 2024
 - Video creation and social media management.
 - Editorial book editing and cover design.

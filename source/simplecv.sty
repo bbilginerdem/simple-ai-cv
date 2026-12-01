@@ -100,8 +100,11 @@
   \ifstrempty{#1}{\vspace{2pt}}{%
     \vspace{2pt}\noindent{\large \textcolor{color-detail}{#1}}\par\vspace{3pt}}%
   \noindent\def\simplecv@sep{}{\small \forcsvlist{\simplecv@contact}{#3}}\par
-  \vspace{5pt}
-  \noindent\textcolor{color-title}{\rule{\linewidth}{1pt}}
+  \vspace{4pt}
+  % The rule ends its own paragraph with no interline glue, so the first
+  % section title sits close under it instead of a full blank line below.
+  \noindent\textcolor{color-title}{\rule{\linewidth}{1pt}}\par\nointerlineskip
+  \vspace{-4pt}
   \endgroup
 }
 \makeatother
@@ -130,7 +133,7 @@
 
 % Lists
 \newcommand{\outerlist}[1]{
-  \begin{itemize}[leftmargin=*] #1
+  \begin{itemize}[leftmargin=*,itemsep=4pt] #1
 \end{itemize}}
 \newcommand{\denseouterlist}[1]{
   \begin{itemize}[leftmargin=*,itemsep=0pt] #1
