@@ -1,29 +1,28 @@
 Behzat Bilgin Erdem
-Yazılım Mühendisi, 5+ Yıl — API, Yapay Zekâ & Sistem Entegrasyonu
+Yazılım Mühendisi, 5+ Yıl — React Native, TypeScript & Performans Odaklı Arayüz
 E-posta: bbilgin.erdem@gmail.com | Tel: +90 545 932 4879
 Web: behzatbilginerdem.com | LinkedIn: bbilginerdem | GitHub: bbilginerdem
 
-27 Kasım 2026
+2 Aralık 2026
 
-Kime: İşe Alım Ekibi
-Yazılım Uzmanı
+Kime: Efsora — İşe Alım Ekibi
 
-Konu: Yazılım Uzmanı Başvurusu
+Konu: Senior Mobile Developer Pozisyonu Başvurusu
 
-Sayın Yetkili,
+Sayın İşe Alım Ekibi,
 
-Kuru meyve sektöründe faaliyet gösteren şirketinizin ilan ettiği Yazılım Uzmanı pozisyonuna başvuruyorum. İlanın yazılım projeleri, API’ler, sistem entegrasyonları, veri tabanlı uygulamalar, yapay zekâ araçları, süreç otomasyonu ve bölümler arası koordinasyon vurgusu; 5+ yıllık uçtan uca yazılım, API ve veri sistemleri deneyimimle örtüşüyor.
+Efsora için açılan Senior Mobile Developer pozisyonuna başvuruyorum. Müşteri Ar-Ge projelerinde yapay zekâ mühendisleri ve ürün yöneticileriyle birlikte performansın kritik olduğu React Native deneyimleri tasarlamak ve prototiplemek, 5+ yıllık yazılım mühendisliği kariyerimde yaptığım mobil, ön yüz ve prototipleme çalışmalarıyla yakından örtüşüyor.
 
-Python ve SQL ile arka yüz servisleri, PostgreSQL ve Oracle DB veri modelleme, REST ve GraphQL API’leri, güvenli kimlik doğrulama akışları, Docker tabanlı dağıtımlar ve yapay zekâ model entegrasyonu üzerine çalıştım. Orta Doğu Teknik Üniversitesi Fizik lisansım ve Bilimsel Hesaplama yüksek lisans çalışmalarım; sayısal modelleme, istatistiksel analiz ve büyük hesaplama problemlerinde bellek yönetimi temellerimi güçlendirdi.
+Geçmişimde React Native, React/Next.js, TypeScript, JavaScript ve Redux; Bluetooth ile donanım entegrasyonu, yapay zekâ destekli ürün özellikleri, performans optimizasyonu, Jest ve birim testleri ile kurucu ortak olarak MVP teslimi bulunuyor. Fizik altyapım, karmaşık teknik problemleri analiz etme biçimimi şekillendiriyor.
 
 Öne çıkan deneyimlerim:
 
-- API ve sistem entegrasyonu: NexArb’da FastAPI arka yüzünü entegre ettim, 12 kritik API darboğazını çözerek gecikme süresini %35 azalttım; FirstBatch’te GraphQL veri çekme katmanı kurarak gereksiz API çağrılarını %60 ve sayfa yükleme süresini 450ms azalttım.
-- İş uygulamaları ve otomasyon: Keta için karmaşık veri ilişkileri, otomatik içerik iş akışları ve optimize edilmiş PostgreSQL sorguları tasarladım; Next.js ön yüzü, Strapi CMS ve veritabanını Docker ve Docker Compose ile konteynerize ettim.
-- Yapay zekâ ve veri yoğun iş akışları: VideoAI’da ses/video model entegrasyonu ve performans optimizasyonu içeren yapay zekâ destekli gösterge paneli geliştirdim; çok gigabaytlık dosyaları güvenli şekilde sunucuya aktaran sürükle-bırak yükleme akışını kurdum.
-- Veri tabanı ve gerçek zamanlı sistemler: Volthread’de Oracle DB üzerinde günde 10.000+ işlem gerçekleştiren Java ve Spring Boot servisleri yazdım; Uzay ve Hızlandırıcı Teknolojileri Uygulama ve Araştırma Merkezi’nde veritabanı yönetimi ve donanım otomasyonu yaparak %99.9 çalışma süresi ve 100ms altı izleme sağladım.
+- React Native teslimi: Partylee'nin kurucu ortağı olarak 4.7 yıldızlı beta puanı alan platformlar arası mobil uygulamanın React Native ön yüzüne liderlik ettim ve MVP'yi ilk ayında 2.500 tekil ziyaretçiye ulaştırdım.
+- Ar-Ge ve cihaz entegrasyonu: Uzay ve Hızlandırıcı Teknolojileri Uygulama ve Araştırma Merkezi'nde React Native uygulamalarını Bluetooth üzerinden 12 özel cihaza bağladım ve 100ms altı gecikmeyle gerçek zamanlı izleme için gömülü sistemden mobile veri akışı tasarladım.
+- Performans mühendisliği: NexArb'da 12 kritik API darboğazını çözerek gecikmeyi %35 azalttım; FirstBatch'te GraphQL ile sayfa yüklenme süresini 450ms kısalttım; Cubicl'de ağır üçüncü taraf kütüphaneleri değiştirerek paket boyutunu 150KB küçülttüm.
+- Yapay zekâ entegrasyonu, animasyon ve kalite: VideoAI'nin ses/video model entegrasyonu ve çok gigabaytlık yüklemeler içeren yapay zekâ destekli gösterge panelini geliştirdim; ankaralindyhop.org için GSAP animasyonlu, mobil öncelikli bir site geliştirdim; Volthread'de %85 kod kapsamına ulaşan birim testleri kurdum.
 
-Yazılım, entegrasyon ve yapay zekâ projelerinizde mevcut uygulamaları iyileştirerek, teknik çalışmaları bölümler arasında koordine ederek ve güvenli veri odaklı çözümler geliştirerek katkı sağlamaktan memnuniyet duyarım. Zamanınız ve değerlendirmeniz için teşekkür ederim.
+Bu uygulamalı React Native, performans ve prototipleme deneyimini, her sürümün arkasında dikkatli test ve doğrulama ile Efsora'nın kurumsal mobil uygulamalarına taşımak isterim. Zamanınız ve değerlendirmeniz için teşekkür ederim.
 
 Saygılarımla,
 Behzat Bilgin Erdem
