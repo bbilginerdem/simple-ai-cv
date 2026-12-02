@@ -15,24 +15,53 @@
 \usepackage{moresize}                       % HUGE size
 \usepackage{etoolbox}                       % CSV lists, patching helpers
 \usepackage{needspace}                      % keep an entry and its bullets together
-\usepackage{fontspec}                       % System fonts
+\usepackage{fontspec}                       % System and bundled fonts
+\usepackage{tikz}                           % Header band and section markers
 
-% Main font. Set \cvfont in cv-en.tex or cv-tr.tex to any installed family, e.g. "Segoe UI".
-% Leave it empty to keep the classic Computer Modern serif.
-\providecommand{\cvfont}{}
-\ifx\cvfont\empty
-  \setmainfont{Latin Modern Roman}
-\else
-  \setmainfont{\cvfont}[Numbers = Lining, Scale = 0.96]
-\fi
+% ---------------------------------------------------------------------------
+% Palette. Ink text, a deep teal accent and a dark ink-to-teal header band.
+% Set \theme to any xcolor name to swap the accent; "cvaccent" is the default.
+% ---------------------------------------------------------------------------
+\definecolor{cvaccent}{HTML}{0F766E}       % teal 700
+\definecolor{color-ink}{HTML}{0F172A}      % body text
+\definecolor{color-detail}{HTML}{5B6676}   % muted text: locations, dates
+\definecolor{color-hair}{HTML}{D5DEE4}     % hairlines
+\definecolor{band-a}{HTML}{0B1324}         % header band, left
+\definecolor{band-b}{HTML}{0E3B39}         % header band, right
+\definecolor{band-title}{HTML}{99F6E4}     % headline on the band
+\definecolor{band-text}{HTML}{E2E8F0}      % contacts on the band
+\definecolor{band-stripe}{HTML}{2DD4BF}    % thin accent stripe under the band
+\providecommand{\theme}{cvaccent}
+\colorlet{color-title}{\theme}
+\colorlet{color-text}{color-ink}
 
-% % Chinese
-% \usepackage{xeCJK}
-% \setCJKmainfont{BabelStone Han}
-
-% % Cyrillic/Russian
-% \usepackage{hyphenat}
-% \babelfont{rm}{Droid Sans}
+% ---------------------------------------------------------------------------
+% Fonts. "DM Sans" (the default) loads the bundled, SIL OFL-licensed fonts in
+% fonts/: DM Sans body, Bricolage Grotesque headings, DM Mono dates and
+% Instrument Serif italic accents. Any other value of \cvfont is a system
+% family; empty keeps Latin Modern. Avoid Segoe UI: its parentheses break the
+% PDF text layer.
+% ---------------------------------------------------------------------------
+\providecommand{\cvfont}{DM Sans}
+\ifdefstring{\cvfont}{DM Sans}{%
+  \setmainfont{DMSans}[
+    Path = fonts/, Extension = .ttf, Ligatures = TeX,
+    UprightFont = *-Regular, BoldFont = *-Bold,
+    ItalicFont = InstrumentSerif-Italic,
+    Numbers = Lining, Scale = 0.95]
+  \newfontfamily\headingfont{BricolageGrotesque24pt-SemiBold}[Path = fonts/, Extension = .ttf, Ligatures = TeX]
+  \newfontfamily\mediumfont{DMSans-Medium}[Path = fonts/, Extension = .ttf, Ligatures = TeX, Scale = 0.95]
+  \newfontfamily\monofont{DMMono-Regular}[Path = fonts/, Extension = .ttf, Ligatures = TeX, Scale = 0.9]
+}{%
+  \ifx\cvfont\empty
+    \setmainfont{Latin Modern Roman}
+  \else
+    \setmainfont{\cvfont}[Numbers = Lining, Scale = 0.96]
+  \fi
+  \newcommand{\headingfont}{\bfseries}
+  \newcommand{\mediumfont}{}
+  \newcommand{\monofont}{}
+}
 
 % Styling
 \pagestyle{fancy}
@@ -44,19 +73,15 @@
 \raggedright
 \setlength{\tabcolsep}{0in}
 
-% One bullet glyph at every list level: nested dashes read as prose, not list items.
-\renewcommand{\labelitemi}{\textbullet}
-\renewcommand{\labelitemii}{\textbullet}
+% Bullets: a small accent square at every level.
+\newcommand{\cv@bullet}{\raisebox{0.32ex}{\textcolor{color-title}{\rule{3.4pt}{3.4pt}}}}
+\renewcommand{\labelitemi}{\cv@bullet}
+\renewcommand{\labelitemii}{\cv@bullet}
 \setlist{noitemsep, topsep=2pt, partopsep=0pt}
 
 % Quotes
 \usepackage[autostyle,english=american]{csquotes}
 \MakeOuterQuote{"}
-
-% Define colors
-\definecolor{color-text}{gray}{0.10}    % light black
-\definecolor{color-detail}{gray}{0.40}  % dark gray
-\colorlet{color-title}{\theme}          % black
 
 % Hyperlinks
 \newcommand{\link}[2]{\href{#1}{\underline{\smash{#2}}}}
@@ -86,25 +111,40 @@
 % never starts or ends with a stray separator glyph.
 \newcommand{\simplecv@contact}[1]{%
   \simplecv@sep \mbox{#1}%
-  \def\simplecv@sep{\hspace{12pt}}%
+  \def\simplecv@sep{\hspace{14pt}}%
 }
 \makeatother
 
 % Heading: [job title]{name}{comma-separated contact items}
-% Everything stacks in one column so extraction order is name, title, then
-% addresses. Wrap a contact item that contains a comma in braces.
+% Name, title and contacts stack in one column (extraction order: name,
+% title, addresses) on a full-bleed band. The band is drawn first, under the
+% text, from the page top to just below the header box; its position needs
+% the second XeLaTeX run.
 \makeatletter
+\newsavebox{\cv@hdrbox}
+\newlength{\cv@bandpad}
+\setlength{\cv@bandpad}{18pt}
 \newcommand{\headinginline}[3][]{%
   \begingroup
-  \noindent{\HUGE \textcolor{color-title}{#2}}\par
-  \ifstrempty{#1}{\vspace{2pt}}{%
-    \vspace{2pt}\noindent{\large \textcolor{color-detail}{#1}}\par\vspace{3pt}}%
-  \noindent\def\simplecv@sep{}{\small \forcsvlist{\simplecv@contact}{#3}}\par
-  \vspace{4pt}
-  % The rule ends its own paragraph with no interline glue, so the first
-  % section title sits close under it instead of a full blank line below.
-  \noindent\textcolor{color-title}{\rule{\linewidth}{1pt}}\par\nointerlineskip
-  \vspace{-4pt}
+  \savebox{\cv@hdrbox}{\parbox[b]{\linewidth}{%
+    \raggedright
+    {\headingfont\fontsize{31}{33}\selectfont\color{white}#2}\par
+    \ifstrempty{#1}{}{%
+      \vspace{4pt}{\mediumfont\fontsize{12}{14.5}\selectfont\color{band-title}#1}\par}%
+    \vspace{8pt}%
+    {\small\color{band-text}\def\simplecv@sep{}\forcsvlist{\simplecv@contact}{#3}}%
+  }}%
+  \noindent
+  \begin{tikzpicture}[remember picture, overlay]
+    \coordinate (cvbot) at (0, -\cv@bandpad);
+    \coordinate (cvstripe) at (0, -\cv@bandpad - 2.5pt);
+    \shade[left color=band-a, right color=band-b]
+      (current page.north west) rectangle (current page.east |- cvbot);
+    \fill[band-stripe]
+      (current page.west |- cvbot) rectangle (current page.east |- cvstripe);
+  \end{tikzpicture}%
+  \usebox{\cv@hdrbox}\par
+  \vspace{\cv@bandpad}\vspace{8pt}%
   \endgroup
 }
 \makeatother
@@ -117,11 +157,17 @@
   \end{multicols}
 }
 
-% Section titles
-\titleformat{\section}{%
-  \raggedright\Large\bfseries\color{color-title}\addfontfeatures{LetterSpace=4}}{}{0em}{}
-[\color{color-title}\titlerule\vspace{-\smallskipamount}]
-\titlespacing*{\section}{0pt}{10pt}{5pt}
+% Section titles: accent marker, title, hairline to the right margin.
+\makeatletter
+\newcommand{\cv@sectionmark}{%
+  \tikz[baseline=0pt]\fill[color-title, rounded corners=1.6pt] (0,0) rectangle (8pt,8pt);}
+\newcommand{\cv@sectiontitle}[1]{%
+  #1\hspace{9pt}{\color{color-hair}\leaders\vrule height 3.8pt depth -3.1pt\hfill}\kern0pt}
+\titleformat{\section}
+  {\raggedright\headingfont\fontsize{14}{16}\selectfont\color{color-ink}}
+  {}{0em}{\cv@sectionmark\hspace{8pt}\cv@sectiontitle}
+\titlespacing*{\section}{0pt}{13pt}{6pt}
+\makeatother
 
 % Subsection titles
 \titleformat{\subsection}{%
@@ -129,17 +175,17 @@
 \titlespacing*{\subsection}{0pt}{6pt}{3pt}
 
 % Footer
-\fancyfoot[R]{Page \thepage \hspace{1pt} of \pageref{LastPage}}
+\fancyfoot[R]{\footnotesize\color{color-detail}Page \thepage \hspace{1pt} of \pageref{LastPage}}
 
 % Lists
 \newcommand{\outerlist}[1]{
-  \begin{itemize}[leftmargin=*,itemsep=4pt] #1
+  \begin{itemize}[leftmargin=*,itemsep=5pt] #1
 \end{itemize}}
 \newcommand{\denseouterlist}[1]{
-  \begin{itemize}[leftmargin=*,itemsep=0pt] #1
+  \begin{itemize}[leftmargin=*,itemsep=1pt] #1
 \end{itemize}}
 \newcommand{\innerlist}[1]{
-  \begin{itemize}[topsep=0pt] #1
+  \begin{itemize}[topsep=1pt,leftmargin=14pt] #1
 \end{itemize}}
 \newcommand{\orderedouterlist}[1]{
   \begin{enumerate}[leftmargin=*] #1
@@ -161,18 +207,20 @@
     \vspace{-\smallskipamount}%
     \item[]\small{\textit{#4}}}}
 
+% Org + location, role + dates (jobs, education, projects). The role is set in
+% the accent colour and the dates in DM Mono.
 \newcommand{\entrybig}[5][]{
 \needspace{5\baselineskip}  % an entry that starts a page should finish on it
-\item[#1]  % org + location, role + dates (jobs, education)
+\item[#1]
   \begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}r@{}}
-    {\normalsize\bfseries #2} & {\small\textcolor{color-detail}{#3}} \\
-    {\small #4} & {\small\textcolor{color-detail}{#5}} \\
+    {\normalsize\bfseries\color{color-ink} #2} & {\small\color{color-detail}#3} \\[1pt]
+    {\small\mediumfont\color{color-title} #4} & {\footnotesize\monofont\color{color-detail}#5} \\
 \end{tabular*}}
 
 \newcommand{\entryrole}[2]{% extra role + dates under the same \entrybig (promotions)
   \par\nobreak\vspace{-\parskip}\nointerlineskip
   \begin{tabular*}{\linewidth}{l@{\extracolsep{\fill}}r}
-    {\small#1} & {\small #2} \\
+    {\small\mediumfont\color{color-title}#1} & {\footnotesize\monofont\color{color-detail}#2} \\
 \end{tabular*}}
 
 \newcommand{\entrybigonecol}[3][]{
@@ -188,11 +236,11 @@
   \ifnum\@listdepth>0
 \item[]% empty list item to position the rule
   \par\nobreak\nointerlineskip\vspace*{\smallskipamount}
-  \noindent\textcolor{color-title}{\rule{\linewidth}{0.1pt}}%
+  \noindent\textcolor{color-hair}{\rule{\linewidth}{0.4pt}}%
   \par\nobreak\nointerlineskip\vspace*{\smallskipamount}
   \else
   \par\nobreak\nointerlineskip\vspace*{\smallskipamount}
-  \noindent\textcolor{color-title}{\rule{\linewidth}{0.1pt}}%
+  \noindent\textcolor{color-hair}{\rule{\linewidth}{0.4pt}}%
   \par\nobreak\nointerlineskip\vspace*{\smallskipamount}
 \fi}
 \makeatother
