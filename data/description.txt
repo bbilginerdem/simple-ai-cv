@@ -2,46 +2,38 @@
 # Replace everything under this header when you switch jobs.
 # If this file still has only these comments, the CV must not be rewritten yet.
 
+About the job
 
-Job Title: Senior Mobile Developer
+QUALIFICATIONS AND JOB DESCRIPTION
 
-
-Location: Ankara
-
-
-About Efsora
-
-We are a fast-growing software and AI development company that partners with innovative enterprises and scaleups to deliver large, cutting-edge R&D projects. Our teams work as extensions of our clients’ internal R&D, combining advanced technology expertise, AI-centric engineering, and agile development to build impactful solutions. We focus on augmenting our clients’ R&D capabilities, accelerating innovation, and managing technical risks from early-stage prototyping to full-scale deployment.
+Ekin is a 28-year young technology company operating in 40 countries with a growing team of 250+ people. We are shaping the future of smart cities and public safety with cutting-edge AI technologies.
 
 
-As part of our team, you’ll work on exciting, high-stakes projects that shape the future of industries, collaborate with top-tier talent, and grow your skills at the frontier of AI and software development.
+QUALIFICATIONS
+
+    Bachelor's degree in Computer Engineering, Software Engineering or a related field,
+    Minimum 2 years of professional experience in software development,
+    Hands-on experience with at least one of the following: Node.js, NestJS, Angular, React or Next.js,
+    Knowledge of NoSQL databases, particularly MongoDB; hands-on experience is a plus,
+    Familiarity with containerization and orchestration technologies such as Docker and Kubernetes; hands-on experience is a plus,
+    Familiarity with version control and CI/CD processes using Git and tools such as Jenkins or GitLab CI/CD,
+    Comfortable working in a Linux environment and using basic shell commands; practical experience is a plus,
+    Ability to use modern AI tools and technologies effectively and responsibly throughout the software development process,
+    Ability to understand technical requirements and develop independently in line with project planning,
+    Strong communication skills and willingness to share technical knowledge and collaborate within the team,
+    Ability to adapt to shifting priorities across multiple projects,
+    Strong analytical and problem-solving skills,
+    Commitment to documentation, code quality, testability and sustainable software development principles,
+    Good command of English, both written and spoken,
 
 
-The Opportunity
+JOB DESCRIPTION
 
-We are seeking an exceptional Senior Mobile Developer with a mastery of React Native to lead the technical development of our mobile applications. You will be building high-stakes, enterprise-grade mobile applications where performance, accuracy, and reliability are paramount. You will be responsible for designing, prototyping, and building core mobile experiences within a cross-functional team of AI engineers, product managers, and software developers.
-
-
-What You'll Do
-
-    React Native Development: Design, build, and maintain advanced, high-performance features for our applications using React Native.
-    Performance Engineering: Relentlessly profile and optimize the application for low-latency rendering, smooth animations, and thermal/battery efficiency.
-    Prototyping & R&D: Research and prototype novel approaches to solving complex technical challenges, including custom visualizations and AI integrations.
-    Quality & Best Practices: Write robust, maintainable, and highly reliable code. Participate in rigorous testing, validation, and documentation to ensure enterprise-grade stability.
-
-
-What We're Looking For
-
-    Experience: 5+ years of professional mobile development experience.
-    React Native Expertise: Deep proficiency in React Native and the JavaScript/TypeScript ecosystem. You should have a strong understanding of state management (Redux, Context API, etc.) and hooks.
-    Testing: Strong experience with mobile testing frameworks (such as Jest, Detox, or React Native Testing Library) and a commitment to writing robust unit, integration, and UI tests.
-    DevOps: Proven experience with CI/CD pipelines for automated mobile app builds, testing, and release management (e.g., Fastlane, GitHub Actions).
-    Problem Solver: Exceptional analytical and problem-solving skills, with a proven ability to tackle novel and complex challenges.
-    Portfolio: A portfolio of released applications that showcases your work in React Native.
-
-
-Bonus Points If You Have
-
-    Native Platform Knowledge: Proficiency in native development for Swift / Objective-C (iOS) or Kotlin / Java (Android) to build custom native modules.
-    Flutter Expertise: Experience building applications using the Flutter framework.
-    Advanced Graphics: Experience developing for iOS / ARKit or Android / ARCore.
+    Develop, maintain and improve features for our smart city platform, which serves customers in many countries, as well as our other products and projects,
+    Build backend services and frontend applications using Node.js/NestJS and Angular/React/Next.js,
+    Take ownership of development tasks in line with technical planning and deliver them end-to-end,
+    Provide development support across different projects, including web, mobile and sensor-based solutions, as priorities require.
+    Gradually take part in analyzing customer requirements and in technical meetings with international customers,
+    Analyze and resolve technical issues, support customer requests and coordinate with relevant stakeholders when needed,
+    Work with containerized deployments and CI/CD pipelines using Docker, Kubernetes and Jenkins/GitLab CI,
+    Write clean, testable and well-documented code, and contribute to code reviews and knowledge sharing within the team.

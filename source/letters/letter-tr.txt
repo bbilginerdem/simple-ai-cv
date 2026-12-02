@@ -1,28 +1,28 @@
 Behzat Bilgin Erdem
-Yazılım Mühendisi, 5+ Yıl — React Native, Expo & TypeScript Mobil Uygulamalar
+Yazılım Mühendisi, 5+ Yıl — Full-Stack Web, Mobil & Cihaz Entegre Sistemler
 E-posta: bbilgin.erdem@gmail.com | Tel: +90 545 932 4879
 Web: behzatbilginerdem.com | LinkedIn: bbilginerdem | GitHub: bbilginerdem
 
 2 Aralık 2026
 
-Kime: Efsora — İşe Alım Ekibi
+Kime: Ekin — İşe Alım Ekibi
 
-Konu: Senior Mobile Developer Pozisyonu Başvurusu
+Konu: Yazılım Geliştirme Pozisyonu Başvurusu
 
 Sayın İşe Alım Ekibi,
 
-Efsora için açılan Senior Mobile Developer pozisyonuna başvuruyorum. Müşteri Ar-Ge projelerinde yapay zekâ mühendisleri ve ürün yöneticileriyle birlikte performansın kritik olduğu React Native deneyimleri tasarlamak ve prototiplemek, 5+ yıllık yazılım mühendisliği kariyerimde yaptığım mobil, ön yüz ve prototipleme çalışmalarıyla yakından örtüşüyor.
+Ekin'deki yazılım geliştirme pozisyonuna başvuruyorum. Akıllı şehir platformu için arka yüz servisleri ile Angular, React ve Next.js uygulamaları geliştirmek ve web, mobil ve sensör tabanlı projelere destek vermek, 5+ yıllık yazılım mühendisliği kariyerimde yaptığım full-stack çalışmalarla yakından örtüşüyor.
 
-Geçmişimde React Native, Expo, TypeScript, Redux ve Zustand; Jest, React Native Testing Library ve Maestro ile test, EAS derlemeli GitHub Actions CI, Bluetooth ile donanım entegrasyonu, yapay zekâ destekli ürün özellikleri ve performans optimizasyonu bulunuyor. Fizik altyapım, karmaşık teknik problemleri analiz etme biçimimi şekillendiriyor.
+Geçmişimde TypeScript, JavaScript, React, Next.js, Angular ve Node.js; Docker tabanlı dağıtımlar, GitHub Actions CI, otomatik testler, React Native mobil uygulamalar ve Bluetooth ile donanım entegrasyonu bulunuyor. Fizik altyapım, teknik problemleri analiz etme ve çözme biçimimi şekillendiriyor.
 
 Öne çıkan deneyimlerim:
 
-- React Native teslimi: Serbest çalışan olarak çevrimdışı öncelikli bir React Native ve Expo sağlık uygulaması olan VervaFit'i (yayın öncesi) geliştiriyorum ve Keta öğrenme platformunu Android, iOS ve web için React Native'e taşıdım; daha önce Partylee'nin React Native ön yüzüne liderlik ederek 4.7 yıldızlı beta puanına ulaştım ve Final Compendium ile Ex-xport uygulamalarını geliştirdim.
-- Test ve CI/CD: VervaFit'te program motorunu saf fonksiyonlarla birim testine aldım; Jest, React Native Testing Library ve Maestro uçtan uca testleri ekledim ve EAS önizleme derlemeleriyle GitHub Actions CI kurdum.
-- Performans mühendisliği: VervaFit'in Android JavaScript paketini 3.883 KB'tan 3.357 KB'a indirdim; NexArb'da 12 kritik API darboğazını çözerek gecikmeyi %35 azalttım; FirstBatch'te sayfa yüklenme süresini 450ms kısalttım.
-- Ar-Ge, cihazlar ve yapay zekâ: Uzay ve Hızlandırıcı Teknolojileri Uygulama ve Araştırma Merkezi'nde React Native uygulamalarını Bluetooth üzerinden 12 özel cihaza bağlayarak 100ms altı gecikmeyle gerçek zamanlı izleme sağladım; VideoAI'nin yapay zekâ destekli ses/video gösterge panelini geliştirdim.
+- Full-stack teslimat: NexArb'da güvenli kimlik doğrulama ve 500+ eşzamanlı kullanıcı için gösterge panelleri içeren iki web uygulamasını uçtan uca mimariledim ve 12 API darboğazını çözerek gecikmeyi %35 azalttım; serbest çalışan olarak B2B kullanıcılar için Waste-Age'in Next.js ve Node.js tabanlı veri görselleştirme platformunu geliştirdim.
+- Konteynerler, CI ve kalite: Keta platformu için Next.js, Strapi ve PostgreSQL'i Docker Compose ile konteynerize ettim; VervaFit için Jest, React Native Testing Library ve Maestro testleriyle GitHub Actions CI kurdum; Volthread'de %85 birim test kapsamına ulaştım.
+- Angular ve ön yüz: Cubicl'de 5 kritik Angular modülünün sorumluluğunu üstlendim, paket boyutunu 150KB küçülttüm ve teknik borcu %20 azalttım; FirstBatch'te GraphQL ile sayfa yüklenme süresini 450ms kısalttım.
+- Mobil ve sensör tabanlı çözümler: Uzay ve Hızlandırıcı Teknolojileri Uygulama ve Araştırma Merkezi'nde React Native uygulamalarını Bluetooth üzerinden 12 özel cihaza bağlayarak 100ms altı gecikmeyle gerçek zamanlı izleme sağladım; Keta web platformunu Android, iOS ve web için React Native'e taşıdım.
 
-Bu uygulamalı React Native, test ve performans deneyimini, her sürümün arkasında dikkatli doğrulama ile Efsora'nın kurumsal mobil uygulamalarına taşımak isterim. Zamanınız ve değerlendirmeniz için teşekkür ederim.
+Konteyner deneyimim şimdiye kadar Docker ve Docker Compose, CI deneyimim ise GitHub Actions üzerine; bu temeli Kubernetes ve Jenkins ya da GitLab CI'a taşımaya hazırım. Ekin'in platformunda özelliklerin sorumluluğunu almak, temiz ve test edilebilir kodla ekibe katkı sağlamak ve bilgi paylaşımında bulunmak isterim. Zamanınız ve değerlendirmeniz için teşekkür ederim.
 
 Saygılarımla,
 Behzat Bilgin Erdem
